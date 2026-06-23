@@ -1,6 +1,8 @@
 package com.restaurante.model.usuario;
 
-public class Cliente extends Usuario{
+import com.restaurante.notificacao.Notificacao;
+
+public class Cliente extends Usuario implements Notificacao {
     private String endereco;
 
     public Cliente(String endereco) {
@@ -28,5 +30,10 @@ public class Cliente extends Usuario{
                 ", telefone='" + getTelefone() + '\'' +
                 ", endereco='" + endereco + '\'' +
                 '}';
+    }
+
+    @Override
+    public void enviarNotificacao(String mensagem) {
+        System.out.println("Mensagem para " + getNome() + ": " + mensagem);
     }
 }

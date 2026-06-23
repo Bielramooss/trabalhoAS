@@ -163,8 +163,8 @@ public class PedidoService {
         pedidos.get(indice).setStatus(status);
 
         System.out.println("Status alterado com sucesso!");
-        System.out.println("Mensagem enviada para " + pedidos.get(indice).getCliente().getNome()
-                + ": seu pedido agora está como " + status);
+
+        pedidos.get(indice).getCliente().enviarNotificacao("Seu pedido agora está com status: " + status);
     }
 
     public void removerItem() {
