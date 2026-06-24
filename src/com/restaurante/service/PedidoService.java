@@ -106,6 +106,7 @@ public class PedidoService {
         int opcao;
 
         do {
+            System.out.println("FORMA DE PAGAMENTO: ");
             System.out.println("1 - Pix");
             System.out.println("2 - Dinheiro");
             System.out.println("3 - Cartão");
